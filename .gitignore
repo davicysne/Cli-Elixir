@@ -1,0 +1,12 @@
+/_build/
+/deps/
+erl_crash.dump
+*.ez
+
+contacts.json
+
+.DS_Store
+
+.vscode/
+
+.elixir_ls/
